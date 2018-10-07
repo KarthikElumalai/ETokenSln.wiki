@@ -13,3 +13,5 @@ This page will contains all the links and data to learn
 
 - [Github Webcast](https://www.youtube.com/watch?v=6fByt0o4UYs)
 
+### Nameof 
+-[nameof (C# Reference)](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/nameof)
