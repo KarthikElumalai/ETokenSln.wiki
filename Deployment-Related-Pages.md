@@ -1,4 +1,4 @@
-This pages will contain the details about deployments
+This pages will contain the details about E-Token deployments
 
 Hosted the website in azure. Url:- [http://etokensolution.azurewebsites.net/](http://etokensolution.azurewebsites.net/)
 
