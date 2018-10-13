@@ -8,7 +8,10 @@ Welcome to the ETokenSln wiki!
 
 **Scope of the Project:** Generating the Token System for wherever there is a queue based system.
 
-**How it can help the people:** They can get the token from wherever in the world by just using the browser. It can avoid the traditional writing and phone call token system and save money.
+**How it can help the people:** 
+They can get the token from wherever in the world by just using the browser. It can avoid the traditional writing and phone call token system and save money.
+For people who do not know how to use the internet, we ask the hospital to have a tablet in reception with our site or our app open. So that they can also book. And on top of that, the hospital can also track one system for the token.
+
 
 **Technology Involved:** Visual studio 15.8.5,Asp.net Core 2.1 and Xamrin for Mobile App
 
