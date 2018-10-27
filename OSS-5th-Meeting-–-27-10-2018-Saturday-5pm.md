@@ -6,7 +6,8 @@
 
 3.	Plan document preparation 
       -	Update the Requirement document in the centralized place like Google docs
-        [Etoken Requirement Specification In Google Docs]( https://drive.google.com/open?id=1WUZ-_P0_E2wp-6DogSUgjUzJw8zke0fc)
+
+          - [Etoken Requirement Specification In Google Docs]( https://drive.google.com/open?id=1WUZ-_P0_E2wp-6DogSUgjUzJw8zke0fc)
 
       -	Changing the data and inform to the team.
 
@@ -15,5 +16,23 @@
       -	Creating the tasks
       -	See about the project management tools and techniques like agile and scrum
       -	Putting these agenda’s in the wikipage
+
 5.	Wrap up and Feedback.
         -Plan for the get together in some place
+
+
+
+**Minutes of Meeting**
+
+     **Meeting date**   --   OSS 5th Meeting – 27/10/2018-Saturday 5pm
+     **Meeting Location** --  Skype Online
+      **Participants**  Bala, Giribabu, Mallesh, Manoj, Nilanjan, Karthik
+       
+      **Summary of meeting:**
+
+        -  Discussed about the new project requirement
+        - Discussed to work on the initial and main Flow of the Project 
+        -  Discussed to create a flow   charts and update the SRS document available in the Google docs
+        -  Decided to keep the same repository for new project, by deleting old files and renaming the repository name as “MyHealthSaver”
+        - Discussed about get together plan
+
