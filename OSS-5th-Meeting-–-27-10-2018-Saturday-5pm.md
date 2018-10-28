@@ -7,7 +7,7 @@
 3.	Plan document preparation 
       -	Update the Requirement document in the centralized place like Google docs
 
-          - [Etoken Requirement Specification In Google Docs]( https://drive.google.com/open?id=1WUZ-_P0_E2wp-6DogSUgjUzJw8zke0fc)
+          - [Etoken Requirement Specification In Google Docs](https://docs.google.com/document/d/1nmlhNxsvP9ISvDKCbVisIkuhp5uvGdAJ-yfGWEFB0YY/edit)
 
       -	Changing the data and inform to the team.
 
