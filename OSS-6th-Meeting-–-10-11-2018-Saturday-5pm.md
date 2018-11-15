@@ -29,3 +29,12 @@ API from Practo:
 -       Discussion about Location web API service
 -	Getting Comments from everyone
 -	Discussion about offline meeting
+
+
+
+Attendees:
+
+- Gowtham
+- Manoj
+- nilanjan
+- karthik
