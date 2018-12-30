@@ -1,3 +1,6 @@
+
+
+
 **Queue->**
 Queue Id(Unique)
 BusinessBranchCategoryId(fk)
@@ -8,6 +11,8 @@ NoOfTokens
 IsClose
 
 **Token->** TokenId, TokenValue,IsExpired
+
+
 **STATUS->**
 StatusId
 StatusName
