@@ -16,6 +16,7 @@ http://www.qathome.com/
 
 
 **Our App Name Suggestions:**
+
 Queuek
 
 Qonline(Queue Online)
@@ -29,6 +30,7 @@ NoQ(No Queue)
 
 
 **Tag Line: **
+
 Wait Anywhere
 
 Off-line became On-line
