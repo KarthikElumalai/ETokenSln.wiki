@@ -1,4 +1,5 @@
 OSS 5th Meeting – 27 10 2018 Saturday 5pm
+
 **Meeting Agenda:**
 
 1.	Discussion about the Project Requirement.
@@ -132,3 +133,63 @@ Karthik
 
 Discussed about branching
 Discussed about structure of the project
+
+
+OSS 12th Meeting – 22 12 2018 Saturday 5pm
+Attendees:
+Giribabu
+Nilanjan
+Karthik
+
+Agenda:
+
+Discuss about project DB structure
+Discuss about branching creation
+And many more..
+
+OSS 13th Meeting – 29 12 2018 Saturday 5pm
+
+Attendees
+
+
+Nilanjan
+Giribabu
+Murugan
+Karthik
+
+OSS 14th Meeting – 05 01 2019 Saturday 5pm
+
+Attendees
+
+
+Nilanjan
+Gowtham
+Murugan
+Karthik
+
+OSS 15th Meeting – 12 01 2019 Saturday 5pm  - No Meeting Due to Pongal festival
+
+OSS 16th Meeting – 19 01 2019 Saturday 5pm 
+
+Attendees:
+Giribabu
+Karthik
+
+OSS 17th Meeting – 26 01 2019 Saturday 5pm 
+
+Attendees:
+
+OSS 18th Meeting – 02 02 2019 Saturday 5pm 
+
+Attendees:
+
+OSS 19th Meeting – 09 02 2019 Saturday 5pm 
+
+Attendees:
+
+OSS 20th Meeting – 16 02 2019 Saturday 5pm 
+
+Attendees:
+
+
+
