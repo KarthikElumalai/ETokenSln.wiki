@@ -17,18 +17,26 @@ http://www.qathome.com/
 
 **Our App Name Suggestions:**
 Queuek
+
 Qonline(Queue Online)
+
 OnlineQ(Online Queue)
+
 QAnywhere
+
 NoQ(No Queue)
 
 
 
 **Tag Line: **
 Wait Anywhere
+
 Off-line became On-line
+
 Virtual Line
+
 Queue Management for smart
+
 Get out of the Queue
 
 **Note:** We will add more to this, whenever something comes in our mind,and then we will finalize.
