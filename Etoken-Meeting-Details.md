@@ -78,6 +78,7 @@ Attendees:
 - Manoj
 - nilanjan
 - karthik
+
 OSS 7th Meeting – 17 11 2018 Saturday 5pm 
 - Discussion about project technical Document and others
 
@@ -89,6 +90,37 @@ Attendees:
 
 Nilanjan
 Karthik
+
+OSS 8th Meeting – 24 11 2018 Saturday 5pm
+In the meeting discussed about the task list
+
+Attendees;
+
+Giribabu
+Manoj
+Nilanjan
+Karthik
+
+
+OSS 9th Meeting – 01 12 2018 Saturday 5pm
+Attendees:
+
+Nilanjan and karthik
+
+
+Topics Discussed:
+
+Abstract classes,interfaces,MVVM,Generic,Repository,sql server web project,concurrency,knockout and angular js,viewmodal,
+Resource file(RESX),offline meeting for creating models
+
+OSS 10th Meeting – 08 12 2018 Saturday 5pm
+Attendees
+
+Agenda:
+
+Discuss about the Database design
+
+
 
 OSS 11th Meeting – 15 12 2018 Saturday 5pm
 Attendees:
