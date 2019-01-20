@@ -28,8 +28,7 @@ QAnywhere
 NoQ(No Queue)
 
 
-
-**Tag Line: **
+**Our App Tag Line Suggestions:**
 
 Wait Anywhere
 
